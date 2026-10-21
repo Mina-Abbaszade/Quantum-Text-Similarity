@@ -59,7 +59,6 @@ def generate_pair_circuits(df):
     return pairs, labels
 
 pairs, labels = generate_pair_circuits(full_df)
-
 print(f"Total samples: {len(labels)}")
 
 # -----------------------

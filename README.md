@@ -48,9 +48,8 @@ PYTHONPATH=. python src/training/train_kfold_cosine.py
 
 ## Notes
 
-- Dataset is not included  
-- This repository focuses on similarity learning only  
-- The recommender system is not included  
+- Dataset is included  
+- This repository focuses on similarity learning  
 
 ---
 
